@@ -1,0 +1,18 @@
+# Large files
+*.mp4
+*.avi
+*.mkv
+data/
+videos/
+
+# Python
+__pycache__/
+*.pyc
+*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments
+.env
+venv/
